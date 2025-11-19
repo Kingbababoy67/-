@@ -1,0 +1,20 @@
+img{
+    width: 500px;
+    height: 300px;
+}
+
+body{
+    background-image: url("https://i.pinimg.com/originals/f8/6d/13/f86d13ad5d6d8a0f1378535ce16ade0b.png");
+}
+
+p{
+    color: black;
+    text-align: center;
+    font-size: 50px;
+}
+
+h1{
+    color: black;
+    text-align: center;
+    font-size: 75px;
+}
